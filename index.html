@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+
+</head>
+
+<body>
+
+    <div id="weatherContainer">
+
+        <div id="weatherBox">
+
+            <div class="weatherDashbord">
+
+                <!-- LEFT PANEL -->
+
+                <div class="leftPanel">
+
+                    <!-- DARK MODE -->
+
+                    <button id="darkmode">
+                        ⏾ Dark Mode
+                    </button>
+
+                    <!-- SEARCH -->
+
+                    <form class="weatherForm">
+
+                        <input
+                            type="text"
+                            id="cityInput"
+                            placeholder="Enter city"
+                        >
+
+                        <button type="button" id="btn">
+                            Search
+                        </button>
+
+                    </form>
+
+                    <!-- CURRENT WEATHER -->
+
+                    <div class="weather">
+
+                        <h2 id="city">City: ---</h2>
+
+                        <h1 id="temp">Temperature: ---°C</h1>
+
+                        <p id="emoji">☀️</p>
+
+                        <p id="feelsLike">
+                            Feels like: ---°C
+                        </p>
+
+                        <h3 id="description">
+                            Description: ---
+                        </h3>
+
+                        <p id="humidity">
+                            Humidity: ---%
+                        </p>
+
+                        <p id="windSpeed">
+                            Wind: ---
+                        </p>
+
+                    </div>
+
+                    <!-- ERROR -->
+
+                    <div id="error"></div>
+
+                    <!-- FAVOURITES -->
+
+                    <div class="favouriteSection">
+
+                        <h2>⭐ Favourite Cities</h2>
+
+                        <button id="favouriteBtn" onclick="favouriteBtn()">
+                            + Add to Favourite
+                        </button>
+
+                        <div id="favouriteBox">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT PANEL -->
+
+                <div class="rightPanel">
+
+                    <!-- FORECAST CARDS -->
+
+                    <div id="forcast">
+
+                        <div id="day1">
+                            <ul style="list-style-type:none;">
+                                <li>---</li>
+                                <li style="font-size:30px">---°C</li>
+                                <li>---</li>
+                            </ul>
+                        </div>
+
+                        <div id="day2">
+                            <ul style="list-style-type:none;">
+                                <li>---</li>
+                                <li style="font-size:30px">---°C</li>
+                                <li>---</li>
+                            </ul>
+                        </div>
+
+                        <div id="day3">
+                            <ul style="list-style-type:none;">
+                                <li>---</li>
+                                <li style="font-size:30px">---°C</li>
+                                <li>---</li>
+                            </ul>
+                        </div>
+
+                        <div id="day4">
+                            <ul style="list-style-type:none;">
+                                <li>---</li>
+                                <li style="font-size:30px">---°C</li>
+                                <li>---</li>
+                            </ul>
+                        </div>
+
+                        <div id="day5">
+                            <ul style="list-style-type:none;">
+                                <li>---</li>
+                                <li style="font-size:30px">---°C</li>
+                                <li>---</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
